@@ -1,0 +1,8 @@
+print  (2 + 2)
+print("Hello, World!")  
+print("This is a test file for pytest.")
+print("Testing pytest functionality.")
+
+print("All tests should pass successfully.")
+print("Goodbye, World!")
+print("End of the test file.")
