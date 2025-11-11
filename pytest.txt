@@ -6,3 +6,6 @@ print("Testing pytest functionality.")
 print("All tests should pass successfully.")
 print("Goodbye, World!")
 print("End of the test file.")
+# --- IGNORE ---
+# This line should be ignored by the test
+# Another line to be ignored
